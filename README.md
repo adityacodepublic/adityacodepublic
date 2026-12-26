@@ -1,4 +1,4 @@
-🔧 I’m interested in coding 
+🔧 I’m interested in code
 
 🌱 I’m currently learning Web Development & trying out new things 
 
