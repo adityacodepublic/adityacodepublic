@@ -1,6 +1,6 @@
 🔧 I’m interested in code
 
-🌱 I’m currently learning Web Development & trying out new things 
+🌱 trying out new things 
 
 <!---
 adityacodepublic/adityacodepublic is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
